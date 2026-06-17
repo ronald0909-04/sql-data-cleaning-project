@@ -26,7 +26,7 @@ For this project, I worked with a layoffs dataset and performed different data c
 
 ## Files in this Repository
 
-- Data_Cleaning Project.sql
+- Project.sql
 - layoffs.csv
 
 ## What I Learned
